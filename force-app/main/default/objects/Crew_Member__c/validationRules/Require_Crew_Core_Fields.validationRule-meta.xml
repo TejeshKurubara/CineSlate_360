@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Crew_Core_Fields</fullName>
+    <active>true</active>
+    <description>Enforces mandatory crew fields while preserving Read-Only FLS for Finance.</description>
+    <errorConditionFormula>ISBLANK(TEXT(Department__c)) || ISBLANK(Primary_Role__c) || ISBLANK(TEXT(Availability_Status__c))</errorConditionFormula>
+    <errorDisplayField>Department__c</errorDisplayField>
+    <errorMessage>Department, Primary Role, and Availability Status are required for every Crew Member.</errorMessage>
+</ValidationRule>

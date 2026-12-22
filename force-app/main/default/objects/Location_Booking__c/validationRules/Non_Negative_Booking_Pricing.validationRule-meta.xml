@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Non_Negative_Booking_Pricing</fullName>
+    <active>true</active>
+    <description>Prevents negative pricing or deposits.</description>
+    <errorConditionFormula>(NOT(ISBLANK(Negotiated_Daily_Rate__c)) &amp;&amp; Negotiated_Daily_Rate__c &lt; 0) || (NOT(ISBLANK(Security_Deposit__c)) &amp;&amp; Security_Deposit__c &lt; 0)</errorConditionFormula>
+    <errorDisplayField>Negotiated_Daily_Rate__c</errorDisplayField>
+    <errorMessage>Negotiated Daily Rate and Security Deposit cannot be negative.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valid_Shoot_Date_Range</fullName>
+    <active>true</active>
+    <description>Declarative shoot date window check aligned with M3 Apex date validation.</description>
+    <errorConditionFormula>Shoot_Date__c &lt; Production__r.Start_Date__c || Shoot_Date__c &gt; Production__r.End_Date__c</errorConditionFormula>
+    <errorDisplayField>Shoot_Date__c</errorDisplayField>
+    <errorMessage>Shoot Date must fall within the parent Production Start Date and End Date.</errorMessage>
+</ValidationRule>

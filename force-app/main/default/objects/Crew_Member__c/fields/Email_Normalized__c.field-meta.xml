@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Email_Normalized__c</fullName>
+    <description>Unique text field populated by M2/M3 Before-Save automation from LOWER(TRIM(Email__c)).</description>
+    <caseSensitive>false</caseSensitive>
+    <externalId>false</externalId>
+    <inlineHelpText>System-managed lowercase normalized email key ensuring case-insensitive uniqueness.</inlineHelpText>
+    <label>Email Normalized</label>
+    <length>255</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>true</unique>
+</CustomField>

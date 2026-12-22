@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valid_Location_Rates_And_Cap</fullName>
+    <active>true</active>
+    <description>Validates non-negative rate/parking and positive capacity.</description>
+    <errorConditionFormula>(NOT(ISBLANK(Daily_Rate__c)) &amp;&amp; Daily_Rate__c &lt; 0) || (NOT(ISBLANK(Max_Capacity__c)) &amp;&amp; Max_Capacity__c &lt;= 0) || (NOT(ISBLANK(Parking_Capacity__c)) &amp;&amp; Parking_Capacity__c &lt; 0)</errorConditionFormula>
+    <errorDisplayField>Daily_Rate__c</errorDisplayField>
+    <errorMessage>Daily Rate and Parking Capacity cannot be negative, and Max Capacity must be greater than zero when entered.</errorMessage>
+</ValidationRule>

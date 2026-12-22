@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Shoot_Day__c</fullName>
+    <description>Optional Lookup to Shoot_Day__c.</description>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <inlineHelpText>Optional specific Shoot Day linked to this reservation.</inlineHelpText>
+    <label>Shoot Day</label>
+    <referenceTo>Shoot_Day__c</referenceTo>
+    <relationshipLabel>Location Bookings</relationshipLabel>
+    <relationshipName>Location_Bookings</relationshipName>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

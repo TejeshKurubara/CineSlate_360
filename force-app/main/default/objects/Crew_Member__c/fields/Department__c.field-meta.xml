@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Department__c</fullName>
+    <description>Department classification; metadata required=false enables Read-Only FLS for Finance.</description>
+    <inlineHelpText>Primary production department (enforced required by validation rule).</inlineHelpText>
+    <label>Department</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Direction</fullName>
+                <default>false</default>
+                <label>Direction</label>
+            </value>
+            <value>
+                <fullName>Production</fullName>
+                <default>true</default>
+                <label>Production</label>
+            </value>
+            <value>
+                <fullName>Camera</fullName>
+                <default>false</default>
+                <label>Camera</label>
+            </value>
+            <value>
+                <fullName>Lighting &amp; Grip</fullName>
+                <default>false</default>
+                <label>Lighting &amp; Grip</label>
+            </value>
+            <value>
+                <fullName>Sound</fullName>
+                <default>false</default>
+                <label>Sound</label>
+            </value>
+            <value>
+                <fullName>Art &amp; Set Design</fullName>
+                <default>false</default>
+                <label>Art &amp; Set Design</label>
+            </value>
+            <value>
+                <fullName>Wardrobe &amp; Makeup</fullName>
+                <default>false</default>
+                <label>Wardrobe &amp; Makeup</label>
+            </value>
+            <value>
+                <fullName>VFX &amp; Post</fullName>
+                <default>false</default>
+                <label>VFX &amp; Post</label>
+            </value>
+            <value>
+                <fullName>Stunts</fullName>
+                <default>false</default>
+                <label>Stunts</label>
+            </value>
+            <value>
+                <fullName>Transportation</fullName>
+                <default>false</default>
+                <label>Transportation</label>
+            </value>
+            <value>
+                <fullName>Catering</fullName>
+                <default>false</default>
+                <label>Catering</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

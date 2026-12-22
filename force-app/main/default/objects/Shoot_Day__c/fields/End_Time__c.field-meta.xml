@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>End_Time__c</fullName>
+    <description>DateTime end supporting overnight shoots and M4 calendar.</description>
+    <inlineHelpText>Estimated wrap/end DateTime (may cross midnight for overnight shoots).</inlineHelpText>
+    <label>End Time</label>
+    <required>true</required>
+    <trackHistory>true</trackHistory>
+    <type>DateTime</type>
+</CustomField>

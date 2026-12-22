@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Completed_Shoot_Days__c</fullName>
+    <description>Roll-up count of wrapped shoot days.</description>
+    <inlineHelpText>Count of shoot days marked Wrapped.</inlineHelpText>
+    <label>Completed Shoot Days</label>
+    <summaryFilterItems>
+        <field>Shoot_Day__c.Status__c</field>
+        <operation>equals</operation>
+        <value>Wrapped</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Shoot_Day__c.Production__c</summaryForeignKey>
+    <summaryOperation>count</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

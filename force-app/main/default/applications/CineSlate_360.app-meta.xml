@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#1B2234</headerColor>
+        <shouldOverrideOrgTheme>true</shouldOverrideOrgTheme>
+    </brand>
+    <description>CineSlate 360 - Film Production Scheduling &amp; Crew Command Center</description>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>CineSlate 360</label>
+    <navType>Standard</navType>
+    <tabs>standard-home</tabs>
+    <tabs>Production__c</tabs>
+    <tabs>Shoot_Day__c</tabs>
+    <tabs>Crew_Member__c</tabs>
+    <tabs>Assignment__c</tabs>
+    <tabs>Location__c</tabs>
+    <tabs>Location_Booking__c</tabs>
+    <tabs>Expense__c</tabs>
+    <tabs>standard-report</tabs>
+    <tabs>standard-Dashboard</tabs>
+    <uiType>Lightning</uiType>
+</CustomApplication>

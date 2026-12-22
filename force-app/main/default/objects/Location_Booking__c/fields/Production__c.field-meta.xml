@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Production__c</fullName>
+    <description>Primary Master-Detail to Production__c.</description>
+    <inlineHelpText>Parent production reserving the location.</inlineHelpText>
+    <label>Production</label>
+    <referenceTo>Production__c</referenceTo>
+    <relationshipLabel>Location Bookings</relationshipLabel>
+    <relationshipName>Location_Bookings</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <trackHistory>true</trackHistory>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>true</writeRequiresMasterRead>
+</CustomField>

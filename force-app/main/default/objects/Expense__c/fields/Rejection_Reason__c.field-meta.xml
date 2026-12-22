@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Rejection_Reason__c</fullName>
+    <description>Rejection feedback field for M2 notifications.</description>
+    <inlineHelpText>Explanation provided when an expense is rejected.</inlineHelpText>
+    <label>Rejection Reason</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <type>TextArea</type>
+</CustomField>

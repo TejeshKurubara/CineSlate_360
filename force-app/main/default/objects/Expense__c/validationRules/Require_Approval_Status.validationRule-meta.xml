@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Approval_Status</fullName>
+    <active>true</active>
+    <description>Maintains required status semantics while allowing Permission Set Read-Only FLS.</description>
+    <errorConditionFormula>ISBLANK(TEXT(Approval_Status__c))</errorConditionFormula>
+    <errorDisplayField>Approval_Status__c</errorDisplayField>
+    <errorMessage>Approval Status cannot be blank.</errorMessage>
+</ValidationRule>

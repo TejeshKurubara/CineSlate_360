@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Permit_Required_Before_Confirm</fullName>
+    <active>true</active>
+    <description>Blocks confirming permit-required locations without an Approved permit.</description>
+    <errorConditionFormula>ISPICKVAL(Booking_Status__c, "Confirmed") &amp;&amp; Location__r.Permit_Required__c &amp;&amp; NOT(ISPICKVAL(Permit_Status__c, "Approved"))</errorConditionFormula>
+    <errorDisplayField>Permit_Status__c</errorDisplayField>
+    <errorMessage>This Location requires a filming permit; Permit Status must be Approved before confirming the booking.</errorMessage>
+</ValidationRule>

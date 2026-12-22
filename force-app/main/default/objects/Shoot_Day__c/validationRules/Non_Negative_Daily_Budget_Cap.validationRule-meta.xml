@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Non_Negative_Daily_Budget_Cap</fullName>
+    <active>true</active>
+    <description>Prevents negative daily budget cap.</description>
+    <errorConditionFormula>NOT(ISBLANK(Daily_Budget_Cap__c)) &amp;&amp; Daily_Budget_Cap__c &lt; 0</errorConditionFormula>
+    <errorDisplayField>Daily_Budget_Cap__c</errorDisplayField>
+    <errorMessage>Daily Budget Cap cannot be negative.</errorMessage>
+</ValidationRule>

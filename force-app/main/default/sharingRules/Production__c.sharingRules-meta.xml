@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingCriteriaRules>
+        <fullName>Share_Productions_With_Finance</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>Grants record-level Edit access on Production__c records to CineSlate_Finance_Team without granting Modify All.</description>
+        <label>Share Productions With Finance</label>
+        <sharedTo>
+            <group>CineSlate_Finance_Team</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Status__c</field>
+            <operation>equals</operation>
+            <value>Development, Pre-Production, Principal Photography, Post-Production, Wrapped, On Hold, Cancelled</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Share_Productions_With_Schedulers</fullName>
+        <accessLevel>Edit</accessLevel>
+        <description>Grants record-level Edit access on Production__c records to CineSlate_Scheduler_Team without granting Modify All.</description>
+        <label>Share Productions With Schedulers</label>
+        <sharedTo>
+            <group>CineSlate_Scheduler_Team</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Status__c</field>
+            <operation>equals</operation>
+            <value>Development, Pre-Production, Principal Photography, Post-Production, Wrapped, On Hold, Cancelled</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+    <sharingCriteriaRules>
+        <fullName>Share_Productions_With_Crew</fullName>
+        <accessLevel>Read</accessLevel>
+        <description>Grants record-level Read access on Production__c records to CineSlate_Crew_Viewers without granting Modify All.</description>
+        <label>Share Productions With Crew</label>
+        <sharedTo>
+            <group>CineSlate_Crew_Viewers</group>
+        </sharedTo>
+        <criteriaItems>
+            <field>Status__c</field>
+            <operation>equals</operation>
+            <value>Development, Pre-Production, Principal Photography, Post-Production, Wrapped, On Hold, Cancelled</value>
+        </criteriaItems>
+        <includeRecordsOwnedByAll>true</includeRecordsOwnedByAll>
+    </sharingCriteriaRules>
+</SharingRules>

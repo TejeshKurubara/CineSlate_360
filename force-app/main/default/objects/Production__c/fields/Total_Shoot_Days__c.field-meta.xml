@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Shoot_Days__c</fullName>
+    <description>Roll-up count of all shoot days.</description>
+    <inlineHelpText>Total count of shoot days scheduled under this production.</inlineHelpText>
+    <label>Total Shoot Days</label>
+    <summaryForeignKey>Shoot_Day__c.Production__c</summaryForeignKey>
+    <summaryOperation>count</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

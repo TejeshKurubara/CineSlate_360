@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Booking_Core_Fields</fullName>
+    <active>true</active>
+    <description>Enforces mandatory booking fields while preserving Read-Only FLS for Finance.</description>
+    <errorConditionFormula>ISBLANK(TEXT(Booking_Status__c)) || ISBLANK(Start_Date__c) || ISBLANK(End_Date__c)</errorConditionFormula>
+    <errorDisplayField>Booking_Status__c</errorDisplayField>
+    <errorMessage>Booking Status, Start Date, and End Date are required for every Location Booking.</errorMessage>
+</ValidationRule>

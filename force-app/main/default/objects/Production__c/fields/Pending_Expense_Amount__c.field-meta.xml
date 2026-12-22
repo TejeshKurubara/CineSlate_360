@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Pending_Expense_Amount__c</fullName>
+    <description>Roll-up summary of submitted pending expenses.</description>
+    <inlineHelpText>Sum of expenses currently Submitted for approval.</inlineHelpText>
+    <label>Pending Expense Amount</label>
+    <summarizedField>Expense__c.Amount__c</summarizedField>
+    <summaryFilterItems>
+        <field>Expense__c.Approval_Status__c</field>
+        <operation>equals</operation>
+        <value>Submitted</value>
+    </summaryFilterItems>
+    <summaryForeignKey>Expense__c.Production__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

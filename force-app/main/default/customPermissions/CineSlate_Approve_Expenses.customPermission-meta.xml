@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomPermission xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Authorizes Finance Controllers and Production Admins to approve, mark paid, or reject Production Expenses.</description>
+    <isLicensed>false</isLicensed>
+    <label>CineSlate Approve Expenses</label>
+</CustomPermission>

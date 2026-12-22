@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Location_Type__c</fullName>
+    <description>Type of filming location.</description>
+    <inlineHelpText>Classification of the filming venue.</inlineHelpText>
+    <label>Location Type</label>
+    <required>true</required>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Soundstage</fullName>
+                <default>true</default>
+                <label>Soundstage</label>
+            </value>
+            <value>
+                <fullName>Interior Practical</fullName>
+                <default>false</default>
+                <label>Interior Practical</label>
+            </value>
+            <value>
+                <fullName>Exterior Practical</fullName>
+                <default>false</default>
+                <label>Exterior Practical</label>
+            </value>
+            <value>
+                <fullName>Backlot</fullName>
+                <default>false</default>
+                <label>Backlot</label>
+            </value>
+            <value>
+                <fullName>Studio Facility</fullName>
+                <default>false</default>
+                <label>Studio Facility</label>
+            </value>
+            <value>
+                <fullName>Virtual Stage</fullName>
+                <default>false</default>
+                <label>Virtual Stage</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

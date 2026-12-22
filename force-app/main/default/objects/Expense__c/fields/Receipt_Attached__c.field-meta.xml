@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Receipt_Attached__c</fullName>
+    <description>Receipt attestation flag.</description>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Required when submitting expenses of $100 or more.</inlineHelpText>
+    <label>Receipt Attached</label>
+    <trackHistory>true</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

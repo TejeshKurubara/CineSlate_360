@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valid_Actual_End_Time</fullName>
+    <active>true</active>
+    <description>Ensures recorded Actual End Time follows Start Time.</description>
+    <errorConditionFormula>NOT(ISBLANK(Actual_End_Time__c)) &amp;&amp; Actual_End_Time__c &lt;= Start_Time__c</errorConditionFormula>
+    <errorDisplayField>Actual_End_Time__c</errorDisplayField>
+    <errorMessage>Actual End Time must be later than Start Time.</errorMessage>
+</ValidationRule>

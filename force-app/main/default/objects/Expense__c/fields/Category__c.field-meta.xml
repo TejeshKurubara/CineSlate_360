@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Category__c</fullName>
+    <description>Expense category.</description>
+    <inlineHelpText>Budget expense category.</inlineHelpText>
+    <label>Category</label>
+    <required>true</required>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Cast &amp; Crew</fullName>
+                <default>false</default>
+                <label>Cast &amp; Crew</label>
+            </value>
+            <value>
+                <fullName>Location &amp; Permits</fullName>
+                <default>false</default>
+                <label>Location &amp; Permits</label>
+            </value>
+            <value>
+                <fullName>Camera &amp; Grip Equipment</fullName>
+                <default>false</default>
+                <label>Camera &amp; Grip Equipment</label>
+            </value>
+            <value>
+                <fullName>Art &amp; Set Dressing</fullName>
+                <default>false</default>
+                <label>Art &amp; Set Dressing</label>
+            </value>
+            <value>
+                <fullName>Wardrobe &amp; Makeup</fullName>
+                <default>false</default>
+                <label>Wardrobe &amp; Makeup</label>
+            </value>
+            <value>
+                <fullName>Catering &amp; Craft Services</fullName>
+                <default>false</default>
+                <label>Catering &amp; Craft Services</label>
+            </value>
+            <value>
+                <fullName>Travel &amp; Lodging</fullName>
+                <default>false</default>
+                <label>Travel &amp; Lodging</label>
+            </value>
+            <value>
+                <fullName>Post-Production &amp; VFX</fullName>
+                <default>false</default>
+                <label>Post-Production &amp; VFX</label>
+            </value>
+            <value>
+                <fullName>Insurance &amp; Legal</fullName>
+                <default>false</default>
+                <label>Insurance &amp; Legal</label>
+            </value>
+            <value>
+                <fullName>Miscellaneous</fullName>
+                <default>true</default>
+                <label>Miscellaneous</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

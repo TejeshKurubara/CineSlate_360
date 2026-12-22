@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Email__c</fullName>
+    <description>Crew email; metadata required=false enables FLS restriction for general crew read-only viewers while Require_Crew_Email validation enforces population.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Primary email for call sheet reminders (enforced required by validation rule).</inlineHelpText>
+    <label>Email</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <type>Email</type>
+    <unique>false</unique>
+</CustomField>

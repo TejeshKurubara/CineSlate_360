@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valid_Crew_Rates</fullName>
+    <active>true</active>
+    <description>Requires positive Day Rate and non-negative Overtime Hourly Rate.</description>
+    <errorConditionFormula>ISBLANK(Day_Rate__c) || Day_Rate__c &lt;= 0 || (NOT(ISBLANK(Overtime_Hourly_Rate__c)) &amp;&amp; Overtime_Hourly_Rate__c &lt; 0)</errorConditionFormula>
+    <errorDisplayField>Day_Rate__c</errorDisplayField>
+    <errorMessage>Day Rate must be greater than zero and Overtime Hourly Rate cannot be negative.</errorMessage>
+</ValidationRule>

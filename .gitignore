@@ -1,0 +1,69 @@
+# CineSlate 360 – Git Ignore Rules
+
+# Salesforce CLI, org auth, local state & cache
+.sf/
+.sfdx/
+.localdevserver/
+deploy-options.json
+deploy-*.json
+auth*.json
+*.auth.json
+*authinfo*
+*sfdxurl*
+*authurl*
+
+# Credentials, secrets, keys, and sensitive user identifier exports
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.secret*
+*credentials*.json
+*credentials*.txt
+*token*.json
+*token*.txt
+*user-identifiers*
+
+# Temporary retrieval, package, and scratch folders
+mdapi/
+mdapi_output/
+mdapioutput/
+retrieved/
+retrieve_*/
+unpackaged/
+tmp/
+temp/
+.tmp/
+scratch/
+*.zip
+coverage/
+
+# LWC VS Code autocomplete
+**/lwc/jsconfig.json
+
+# Logs & Apex debug outputs
+logs/
+logs
+*.log
+*.apex.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependency & lint caches
+node_modules/
+.pmdCache
+.eslintcache
+
+# IDE local overrides
+.vscode/*.local
+
+# macOS & Windows system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/

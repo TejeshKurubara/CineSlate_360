@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Primary_Location__c</fullName>
+    <description>Lookup to Location__c.</description>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <inlineHelpText>Primary filming location for the shoot day.</inlineHelpText>
+    <label>Primary Location</label>
+    <referenceTo>Location__c</referenceTo>
+    <relationshipLabel>Shoot Days</relationshipLabel>
+    <relationshipName>Shoot_Days</relationshipName>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <type>Lookup</type>
+</CustomField>

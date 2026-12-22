@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valid_Shoot_DateTime_Window</fullName>
+    <active>true</active>
+    <description>Validates DateTime span including overnight shoots.</description>
+    <errorConditionFormula>End_Time__c &lt;= Start_Time__c</errorConditionFormula>
+    <errorDisplayField>End_Time__c</errorDisplayField>
+    <errorMessage>End Time must be later than Start Time (for overnight shoots, set End Time on the next calendar date).</errorMessage>
+</ValidationRule>

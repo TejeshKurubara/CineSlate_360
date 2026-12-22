@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>End_Date__c</fullName>
+    <description>Reconciled target wrap/end date for M3 Apex date range validation; metadata required=false enables Read-Only FLS for Finance.</description>
+    <inlineHelpText>Target production end/wrap date (enforced required by validation rule).</inlineHelpText>
+    <label>End Date</label>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <type>Date</type>
+</CustomField>

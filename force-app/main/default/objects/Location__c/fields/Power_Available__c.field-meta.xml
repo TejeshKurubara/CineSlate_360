@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Power_Available__c</fullName>
+    <description>Indicates electrical tie-in availability.</description>
+    <defaultValue>true</defaultValue>
+    <inlineHelpText>Check if house power / tie-in is available on site.</inlineHelpText>
+    <label>Power Available</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

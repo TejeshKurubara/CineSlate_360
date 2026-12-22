@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Valid_Assignment_Time_Window</fullName>
+    <active>true</active>
+    <description>Validates DateTime window including overnight assignments.</description>
+    <errorConditionFormula>End_Time__c &lt;= Start_Time__c</errorConditionFormula>
+    <errorDisplayField>End_Time__c</errorDisplayField>
+    <errorMessage>Assignment End Time must be later than Start Time (use next calendar day for overnight shoots).</errorMessage>
+</ValidationRule>

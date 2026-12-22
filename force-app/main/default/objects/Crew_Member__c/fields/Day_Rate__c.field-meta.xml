@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Day_Rate__c</fullName>
+    <description>Standard day rate; metadata required=false enables hiding rate FLS from Coordinators and Crew Read-Only.</description>
+    <inlineHelpText>Standard crew daily rate (enforced &gt; 0 by Valid_Crew_Rates validation rule).</inlineHelpText>
+    <label>Day Rate</label>
+    <precision>12</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>true</trackHistory>
+    <type>Currency</type>
+</CustomField>

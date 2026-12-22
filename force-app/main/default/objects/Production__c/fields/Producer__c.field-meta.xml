@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Producer__c</fullName>
+    <description>User lookup identifying the primary producer/approver.</description>
+    <inlineHelpText>Lead Producer or Line Producer responsible for budget approvals.</inlineHelpText>
+    <label>Producer</label>
+    <referenceTo>User</referenceTo>
+    <relationshipName>Produced_Productions</relationshipName>
+    <required>false</required>
+    <trackHistory>true</trackHistory>
+    <type>Lookup</type>
+</CustomField>

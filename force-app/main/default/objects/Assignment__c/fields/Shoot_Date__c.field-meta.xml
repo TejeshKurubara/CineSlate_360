@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Shoot_Date__c</fullName>
+    <description>Cross-object date formula for schedule list views.</description>
+    <formula>Shoot_Day__r.Shoot_Date__c</formula>
+    <inlineHelpText>Derived calendar date from Shoot Day (non-financial).</inlineHelpText>
+    <label>Shoot Date</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Date</type>
+</CustomField>

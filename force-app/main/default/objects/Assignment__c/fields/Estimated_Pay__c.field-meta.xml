@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Estimated_Pay__c</fullName>
+    <description>Cross-object financial formula; hidden from Coordinators and Crew Read-Only.</description>
+    <formula>BLANKVALUE(Agreed_Day_Rate__c, Crew_Member__r.Day_Rate__c) + (BLANKVALUE(Overtime_Hours__c, 0) * BLANKVALUE(Crew_Member__r.Overtime_Hourly_Rate__c, 0))</formula>
+    <formulaTreatBlanksAs>BlankAsBlank</formulaTreatBlanksAs>
+    <inlineHelpText>Calculated shift pay (restricted to Admin &amp; Finance so crew rates cannot be exposed via formula).</inlineHelpText>
+    <label>Estimated Pay</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <type>Currency</type>
+</CustomField>

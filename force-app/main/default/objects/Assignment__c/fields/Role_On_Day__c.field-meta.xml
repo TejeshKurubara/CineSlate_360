@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Role_On_Day__c</fullName>
+    <description>Assigned role title on shoot day.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Specific role performed on this shoot day.</inlineHelpText>
+    <label>Role On Day</label>
+    <length>80</length>
+    <required>true</required>
+    <trackHistory>true</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>
